@@ -2,24 +2,21 @@
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <link
-      rel="stylesheet"
-      href="stylesheet.css"
-      type="text/css"
-      charset="utf-8"
-    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./style.css" />
     <title>Comida Favorita</title>
   </head>
   <body>
-    <header>
-      <h1>Comida Favorita</h1>
-    </header>
-    <main>
+    <header class="container">
+      <h1 class="title">Comida Favorita</h1>
+    </header class="container">
+    <main class="container bg">
       <section class="flex-container">
-        <div class="mainTitle">
+        <div class="subtitle-container">
           <img
-            class="narutoleft"
+            class="naruto"
             src="./assets/img/naruto-ramen.gif"
             alt="Naruto comendo lamen"
           />
@@ -28,12 +25,11 @@
             <h3>(E o Naruto concorda!)</h3>
           </div>
           <img
-            class="narutoright"
+            class="naruto flip"
             src="./assets/img/naruto-ramen.gif"
             alt="Naruto comendo lamen"
           />
         </div>
-        <small>Por Wanderson Henrique</small>
         <p>
           Lámen, ou rāmen é um alimento japonês. Um prato de lámen normalmente é
           composto por um tipo de macarrão chinês, uma sopa com caldo à base de
@@ -63,9 +59,9 @@
           comum usar o porco e seus ossos.
         </p>
       </section>
-      <section class="container">
-        <figure>
-          <img src="./assets/img/lamen-frente.png" alt="Ramen" title="Ramen" />
+      <section class="receita-container">
+        <figure class="lamen">
+          <img src="./assets/img/lamen-frente.png" alt="lamen-frente" title="lamen-frente" />
         </figure>
         <div class="receita">
             <h3>LAMEN/RAMEN SIMPLES</h3>
@@ -103,51 +99,49 @@
               <li>Nori</li>
             </ol>
         </div>
-        <figure class="ramen2">
-          <img src="./assets/img/lamen-top.png" alt="Ramen" title="Ramen" />
-        </figure>
-        <p class="p4">
-          <a
-            href="https://www.japanhousesp.com.br/artigo/itadakimasu-costume-japones-de-agradecer/#:~:text=Os%20japoneses%20valorizam%20muito%20os,humildemente%20o%20que%20est%C3%A1%20sendo"
-            target="_blank"
-            >Itadakimasu</a
-          >
-          (いただきます)
-        </p>
-        <iframe
-          class="video"
-          width="540"
-          height="315"
-          src="https://www.youtube.com/embed/g5AQKzfQodY"
-          title="YouTube video player"
-          frameborder="0"
-          allow="
-            accelerometer;
-            autoplay;
-            clipboard-write;
-            encrypted-media;
-            gyroscope;
-            picture-in-picture;
-          "
-          allowfullscreen
-        ></iframe>
-        <h3 class="titulo2">
-          Para mais receitas acesse:
-          <a href="https://www.youtube.com/c/GoHanGo" target="_blank"
-            >Go Han Go</a
-          >
-        </h3>
+        <figure class="lamen">
+      <img src="./assets/img/lamen-top.png" alt="lamen-top" title="lamen-top" />
+    </figure>
+    <p class="p4">
+      <a
+        href="https://www.japanhousesp.com.br/artigo/itadakimasu-costume-japones-de-agradecer/#:~:text=Os%20japoneses%20valorizam%20muito%20os,humildemente%20o%20que%20est%C3%A1%20sendo"
+        target="_blank"
+        >Itadakimasu</a
+      >
+      (いただきます)
+    </p>
+    <iframe
+      class="video"
+      width="540"
+      height="315"
+      src="https://www.youtube.com/embed/g5AQKzfQodY"
+      title="YouTube video player"
+      frameborder="0"
+      allow="
+        accelerometer;
+        autoplay;
+        clipboard-write;
+        encrypted-media;
+        gyroscope;
+        picture-in-picture;
+      "
+      allowfullscreen
+    ></iframe>
+    <h3 class="titulo2">
+      Para mais receitas acesse:
+      <a href="https://www.youtube.com/c/GoHanGo" target="_blank"
+        >Go Han Go</a
+      >
+    </h3>
       </section>
     </main>
-    <footer class="container">
-      <div class="flex-container">
-        <img src="./assets/img/lamen-anime.gif" alt="Ramen" id="left" />
+    <footer class="container bg">
+        <img src="./assets/img/lamen-anime.gif" alt="Ramen"/>
         <p>
           &copy;Comida Favorita - 2026. Produzido por
           <a href="https://github.com/Henrique-arievilO">Henrique Oliveira</a>
         </p>
-        <img src="./assets/img/lamen-anime.gif" alt="Ramen" id="right" />
-      </div>
+        <img src="./assets/img/lamen-anime.gif" alt="Ramen" class="flip" />
     </footer>
   </body>
 </html>
